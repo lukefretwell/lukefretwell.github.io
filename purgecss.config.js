@@ -5,13 +5,13 @@ module.exports = {
     content: [
         "./_site/**/*.html",
         "./_site/js/*.js",
-        "./_site/assets/lf-ui/*.js",
+        "./_site/assets/gf-ui/*.js",
     ],
     // Purged in place, same paths in _site.
     css: [
-        "./_site/assets/lf-ui/bootstrap.min.css",
-        "./_site/assets/lf-ui/lf-theme.css",
-        "./_site/assets/lf-ui/lf-components.css",
+        "./_site/assets/gf-ui/bootstrap.min.css",
+        "./_site/assets/gf-ui/gf-theme.css",
+        "./_site/assets/gf-ui/gf-components.css",
         "./_site/css/style.css",
         "./_site/assets/font-awesome/css/all.min.css",
     ],
