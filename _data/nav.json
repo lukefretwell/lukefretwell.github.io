@@ -6,5 +6,8 @@
     { "title": "CV", "url": "/cv" },
     { "title": "Press", "url": "/press" },
     { "title": "Notes", "url": "/notes" }
+  ],
+  "icons": [
+    { "type": "search", "url": "/search/" }
   ]
 }
