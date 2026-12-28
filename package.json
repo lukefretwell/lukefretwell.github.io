@@ -1,13 +1,17 @@
 {
   "scripts": {
     "fonts:copy": "cp node_modules/@fontsource/roboto-mono/files/roboto-mono-latin-400-normal.woff2 assets/fonts/roboto-mono/RobotoMono-Regular.woff2 && cp node_modules/@fontsource/roboto-mono/files/roboto-mono-latin-500-normal.woff2 assets/fonts/roboto-mono/RobotoMono-Medium.woff2",
-    "build": "JEKYLL_ENV=production bundle exec jekyll build && python3 scripts/subset-fa.py && node scripts/purge-css.js"
+    "build": "JEKYLL_ENV=production bundle exec jekyll build && python3 scripts/subset-fa.py && node scripts/purge-css.js",
+    "serve:a11y": "node scripts/gf-serve-site.mjs _site 8091",
+    "a11y": "ramp-check"
   },
   "dependencies": {
     "purgecss": "^7.0.2"
   },
   "devDependencies": {
     "@fontsource/roboto-mono": "^5.2.9",
-    "csso": "^5.0.5"
+    "@playwright/test": "1.63.0",
+    "csso": "^5.0.5",
+    "ramp-check": "github:Mayor-s-Office-of-Innovation/ramp-check#ca23f40"
   }
 }
