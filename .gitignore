@@ -9,3 +9,5 @@ package-lock.json
 * 2.*
 * 2/
 .claude/
+ramp-check-report/
+test-results/
