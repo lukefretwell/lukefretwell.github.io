@@ -8,4 +8,4 @@ redirect_from:
   - /calendar
 ---
 
-<a href="https://calendly.com/lukefretwell" target="_blank" rel="noopener noreferrer" class="btn btn-sm">Schedule <i class="fa-solid fa-arrow-up-right-from-square fa-xs" aria-hidden="true"></i></a>
+<a href="https://calendly.com/lukefretwell" class="btn btn-sm">Schedule <i class="fa-solid fa-arrow-up-right-from-square fa-xs" aria-hidden="true"></i></a>

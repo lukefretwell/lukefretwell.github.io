@@ -136,6 +136,7 @@ exclude:
   - config.local.yml
   - config.production.yml
   - scripts/gf-serve-site.mjs
+  - scripts/check-content.mjs
   - ramp-check.config.js
   - a11y-allowlist.json
   - ramp-check-report
