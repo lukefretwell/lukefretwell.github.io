@@ -10,4 +10,4 @@ news:
     source: NextGov/FCW
 ---
 
-In 2014, I started Agile Government Leadership. It was an open community for government and industry leaders. Together, we learned and worked on agile project management, open source and human-centered design. In 2018, AGL became an official nonprofit. In 2021, it was renamed [Technologists for the Public Good](https://www.publicgood.tech/).
+In 2014, I started Agile Government Leadership (AGL). It was an open community for government and industry leaders. Together, we learned and worked on [agile](/glossary/#agile) project management, [open source](/glossary/#open-source) and [human-centered design](/glossary/#human-centered-design). In 2018, AGL became an official nonprofit. In 2021, it was renamed [Technologists for the Public Good](https://www.publicgood.tech/).

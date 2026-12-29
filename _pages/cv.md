@@ -11,7 +11,7 @@ img-alt: "File with lines icon by Font Awesome"
 
 ## Overview
 
-Government technology executive and entrepreneur with 25+ years of experience. Founded and led companies, products and communities that modernize public-sector digital services. Strengths: culture change, product strategy, and web standards, accessibility, security, open source, data and content.
+[Government technology](/glossary/#govtech) executive and entrepreneur with 25+ years of experience. Founded and led companies, products and communities that modernize public-sector digital services. Strengths: culture change, product strategy, and web standards, accessibility, security, [open source](/glossary/#open-source), data and content.
 
 
 ## Experience
@@ -21,9 +21,9 @@ Government technology executive and entrepreneur with 25+ years of experience. F
 
 December 2024 – Present
 
-* Advise Marin County leadership on digital transformation and innovation.
+* Advise Marin County leaders on digital change and new ideas.
 * Led development of Engage Marin, the County's first digital engagement platform.
-* Co-designed the Marin County Digital Accelerator to improve collaboration across departments.
+* Co-designed the Marin County Digital Accelerator to help departments work together.
 * Built [MarinOS](https://marincountygov.github.io/marin-os/), an experimental, open, AI-led approach to building County apps and documentation.
 
 ### Co-founder, [ScanGov](https://scangov.org)
@@ -32,10 +32,10 @@ January 2024 – Present
 
 * Co-founded a company that monitors government digital experience and helps agencies fix problems.
 * Built the product: automated scans, prioritized task lists, fix tracking and public scorecards.
-* Developed government-wide digital experience standards for AI readiness, security, usability and accessibility.
+* Wrote digital standards for all of government on AI readiness, security, ease of use and accessibility.
 
 
-### CEO/Co-founder, [ProudCity](https://proudcity.com)
+### {% include abbr.html a="CEO" %}/Co-founder, [ProudCity](https://proudcity.com)
 
 January 2016 – November 2024
 
@@ -50,14 +50,14 @@ January 2016 – November 2024
 August 2021 – Present
 
 * Published a collaborative book that helps grow digital culture in government.
-* Convened 25+ leaders from government, business and nonprofits as contributing authors.
+* Brought together 25+ leaders from government, business and nonprofits to write it.
 
 
 ### Founder/Maintainer, [GovFresh](https://govfresh.com)
 
 May 2009 – Present
 
-* Founded civic technology media and innovation lab.
+* Founded [civic technology](/glossary/#civic-tech) media and innovation lab.
 * Publish interviews with government leaders, commentary, podcasts, videos and resources.
 
 
@@ -65,9 +65,9 @@ May 2009 – Present
 
 January 2016 – December 2021
 
-* Supported federal business development through industry relationships and press coverage.
+* Helped win federal work through industry ties and press coverage.
 * Launched Agile Government Leadership, now Technologists for the Public Good, to train staff.
-* Built an internal community of practice to share web accessibility knowledge.
+* Built an internal group where staff share what they know about web accessibility.
 
 
 ### Product Designer, [Alpha.CA.gov](/work/alphacagov)
@@ -85,7 +85,7 @@ December 2019 – March 2020
 December 2014 – August 2019
 
 * Co-developed and maintained a WordPress theme built for government websites.
-* Supported 1,000+ active installations, including non-government sites.
+* Supported 1,000+ live sites, some outside government.
 
 
 ### Consultant
@@ -95,7 +95,7 @@ January 2010 – December 2015
 #### NuCivic (acquired)
 
 * Led rebranding of an open source civic solutions platform.
-* Developed product strategy for DKAN, an open data platform.
+* Developed product strategy for DKAN, an [open data](/glossary/#open-data) platform.
 
 #### FedScoop/StateScoop
 
@@ -133,8 +133,8 @@ April 2005 – August 2006
 
 June 2002 – March 2005
 
-* Core team member in the turnaround of a dot-com startup from near shutdown to a sustainable business.
-* Led planning and build of in-house CRM and sales tools.
+* Helped turn a dot-com startup around, from near shutdown to a steady business.
+* Led planning and build of in-house customer relationship management (CRM) and sales tools.
 * Coordinated a corporate partnership with eBay.
 
 
@@ -153,7 +153,7 @@ August 2000 – December 2000
 * Led web strategy and development for multiple clients.
 
 
-### Web Production Coordinator, ASAE and The Center for Association Leadership
+### Web Production Coordinator, {% include abbr.html a="ASAE" %} and The Center for Association Leadership
 
 March 1999 – July 2000
 
@@ -172,11 +172,11 @@ August 1997 – March 1999
 
 January 1996 – May 1996
 
-* Led the George Mason University newspaper to its first national Associated Collegiate Press honors.
+* Led the George Mason University (GMU) newspaper to its first national Associated Collegiate Press honors.
 * Received the GMU Student Leader award for service as editor-in-chief.
 
 
 ## Education
 
-* BA, International Studies, George Mason University
+* Bachelor of Arts (BA), International Studies, George Mason University
 * BA, Government and Politics, George Mason University
