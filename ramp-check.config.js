@@ -29,6 +29,7 @@ export default {
     "/search/",
     "/site-index/",
     "/glossary/",
+    "/accessibility-statement/",
     "/404.html",
   ],
 
@@ -40,9 +41,9 @@ export default {
     viewport: ["mobile", "desktop"],
   },
 
-  // WCAG 2.2 A and AA block; AAA findings warn. Switch to "wcag-aaa" once the
-  // AAA findings are fixed (govfresh-ui plans/wcag-aaa.md).
-  policy: "wcag22-aa",
+  // WCAG 2.2 A, AA and AAA all block (govfresh-ui plans/wcag-aaa.md).
+  // Reading level (3.1.5) stays a warning: archive posts keep their words.
+  policy: "wcag-aaa",
 
   // Primary navigation (govfresh-ui includes/nav.html), for the cross-page
   // consistency check.
