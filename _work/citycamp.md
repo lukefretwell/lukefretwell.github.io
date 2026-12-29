@@ -1,6 +1,6 @@
 ---
 title: CityCamp
-description: Global unconference on cities and civic tech.
+description: Global unconference on cities and [civic tech](/glossary/#civic-tech).
 website: https://citycamp.com 
 featured: 
 categories:

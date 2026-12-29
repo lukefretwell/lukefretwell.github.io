@@ -28,6 +28,7 @@ export default {
     "/writing",
     "/search/",
     "/site-index/",
+    "/glossary/",
     "/404.html",
   ],
 
